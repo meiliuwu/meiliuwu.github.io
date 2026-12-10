@@ -6,7 +6,7 @@ inline: false
 related_posts: false
 ---
 
-On **2 December 2026**, we welcomed **Dr Lei Zou** from Texas A&M University to GIFTS Lab at the University of Glasgow. In his seminar, *Expect the Unexpected: Responsible GeoAI for a Resilient Future*, Lei shared research on how geospatial AI can help communities prepare for and respond to natural hazards. His case studies explored how to spot disaster impacts that are easy to miss and understand why communities experiencing the same hazard may need different kinds of support.
+On **2 December 2026**, we welcomed **Dr Lei Zou** from Texas A&M University to GIFTS Lab at the University of Glasgow. In his seminar, _Expect the Unexpected: Responsible GeoAI for a Resilient Future_, Lei shared research on how geospatial AI can help communities prepare for and respond to natural hazards. His case studies explored how to spot disaster impacts that are easy to miss and understand why communities experiencing the same hazard may need different kinds of support.
 
 Our discussion turned to **data quality, ethics and stakeholder engagement**. We talked about whose needs the available data capture, whose they might miss, and how the people affected by disasters can help shape the GeoAI tools used to support them.
 
